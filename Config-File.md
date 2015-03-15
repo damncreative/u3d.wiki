@@ -140,6 +140,13 @@ A u3d.json for only one project (inside project folder) could look like this:
   },
   "homepage": "https://github.com/johndoe/asset-project",
 
+  // If AssetServer is given - u3dam update will update this too
+  "assetServer": {
+    "ip": "127.0.0.1", // This is default and don't have to be given
+    "port": "10733", // This is default and don't have to be given
+    "username": "",
+    "password": "",
+  }
 
   // Default Dependencies - String Array
   "dependencies": [
