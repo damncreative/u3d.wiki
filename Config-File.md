@@ -17,21 +17,21 @@ Root folder on computer (example name: MyGameProject):
 - - - MyGameProjectAssets
 - - - MyGameProjectSources
 - - ProjectSettings
-- - u3dam.json (optional)
+- - u3d.json (optional)
 
 - Assets Project
 - - Assets
 - - - MyGameProjectAssets
 - - ProjectSettings
-- - u3dam.json (optional)
+- - u3d.json (optional)
 
 - Source Project
 - - Assets
 - - - MyGameProjectSource
 - - ProjectSettings
-- - u3dam.json (optional)
+- - u3d.json (optional)
 
-- u3dam.json
+- u3d.json
 ```
 
 Each project can be a git repository. The main reason behind this solution
@@ -39,7 +39,7 @@ is to split a large project. [Read more in "Large Projects" section](/Large-Proj
 
 Default Config File for Default Setup:
 
-```JSON
+```JavaScript
 {
   "name": "MyGameProject",
   "projects": {
@@ -68,7 +68,7 @@ Default Config File for Default Setup:
 
 You can simply extend the dependencies like this:
 
-```JSON
+```JavaScript
 {
   ...,
   "projects": {
@@ -88,7 +88,7 @@ You can simply extend the dependencies like this:
 
 You can also do this **(possible but not recommended!)**:
 
-```JSON
+```JavaScript
 {
   ...,
   "projects": {
@@ -102,8 +102,8 @@ You can also do this **(possible but not recommended!)**:
         "CustomStdAsset" // Self defined standard asset
       ],
 
-      // Assets in u3dam registry - Object
-      "u3damDependencies": {
+      // Assets in u3d asset manager registry - Object
+      "u3dDependencies": {
         "awesome-caribbean-tree-textures": "3.0.0" // version of asset
       }
     }
@@ -111,12 +111,12 @@ You can also do this **(possible but not recommended!)**:
 }
 ```
 
-If a project folder contains an u3dam.json file, this file will be loaded
+If a project folder contains an u3d.json file, this file will be loaded
 **before**.
 
-A u3dam.json for only one project (inside project folder) could look like this:
+A u3d.json for only one project (inside project folder) could look like this:
 
-```JSON
+```JavaScript
 {
   // required
   "name": "Asset Project",
@@ -159,11 +159,11 @@ A u3dam.json for only one project (inside project folder) could look like this:
     "CustomStdAsset" // Self defined standard asset
   ],
 
-  // Assets in u3dam registry - Object
-  "u3damDependencies": {
+  // Assets in u3d asset manager registry - Object
+  "u3dDependencies": {
     "awesome-caribbean-tree-textures": "3.0.0" // version of asset
   }
 }
 ```
 
-Info: u3dam registry does not exist yet!
+Info: u3d asset manager registry does not exist yet!
