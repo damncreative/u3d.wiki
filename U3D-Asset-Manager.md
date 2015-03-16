@@ -38,3 +38,9 @@ It provides mechanisms for easy collaboration and synchronization.
 ### To checkout
 - [ ] Possibilites fo AssetDatabase
 - [ ] Support for or from Asset Store
+- [ ] Usage of AssetBundles
+- [ ] AssetServer
+- [ ] Load at runtime
+- [ ] Modifiying thorugh scripts
+- [ ] Reducing File Sizes
+- [ ] Streaming
